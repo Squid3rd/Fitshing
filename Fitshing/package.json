@@ -14,8 +14,8 @@
     "vue-router": "^4.1.6"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.5",
-    "vite": "^8.0.2"
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.6"
   },
   "description": "This template should help get you started developing with Vue 3 in Vite.",
   "main": "vite.config.js",
